@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0C987"
+    tools:context=".CategoryActivity">
+
+
+    <ImageView
+        android:id="@+id/img_birthday"
+        android:layout_width="186dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_birthday"
+        app:layout_constraintEnd_toStartOf="@+id/img_cupcake2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/organic" />
+
+
+    <Button
+        android:id="@+id/button_birthday"
+        android:layout_width="180dp"
+        android:layout_height="66dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="Organic Dog Food"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toTopOf="@+id/img_cupcake3"
+        app:layout_constraintEnd_toStartOf="@+id/button_cupcake2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_birthday" />
+
+
+    <ImageView
+        android:id="@+id/img_cupcake2"
+        android:layout_width="186dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_cupcake2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.375"
+        app:layout_constraintStart_toEndOf="@+id/button_birthday"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.027"
+        app:srcCompat="@drawable/puppybic" />
+
+    <Button
+        android:id="@+id/button_cupcake2"
+        android:layout_width="198dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="32dp"
+        android:text="Puppy Biscute"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toTopOf="@+id/img_cupcake4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/img_birthday" />
+
+    <ImageView
+        android:id="@+id/img_cupcake3"
+        android:layout_width="186dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_cupcake3"
+        app:layout_constraintEnd_toStartOf="@+id/img_cupcake4"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/senior" />
+
+    <Button
+        android:id="@+id/button_cupcake3"
+        android:layout_width="192dp"
+        android:layout_height="47dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Senior Dog Food"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toTopOf="@+id/img_cupcake5"
+        app:layout_constraintEnd_toStartOf="@+id/button_cupcake4"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cupcake4"
+        android:layout_width="186dp"
+        android:layout_height="159dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_cupcake4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/puppybic2" />
+
+    <Button
+        android:id="@+id/button_cupcake4"
+        android:layout_width="177dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="8dp"
+        android:text="Wet Dog Food"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toTopOf="@+id/img_cupcake6"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cupcake5"
+        android:layout_width="186dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_cupcake5"
+        app:layout_constraintEnd_toStartOf="@+id/img_cupcake6"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/toys" />
+
+    <Button
+        android:id="@+id/button_cupcake5"
+        android:layout_width="177dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Toys"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/button_cupcake6"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_cupcake6"
+        android:layout_width="193dp"
+        android:layout_height="155dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/button_cupcake6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/medi" />
+
+    <Button
+        android:id="@+id/button_cupcake6"
+        android:layout_width="177dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="Health"
+        app:backgroundTint="#32746D"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/button_cupcake5" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
